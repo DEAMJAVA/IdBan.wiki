@@ -4,6 +4,7 @@ The mod uses two primary kind of detection methods, namely
 1) Mod Id Channels
 2) Translation Probing
 
+## 1) Id Channels And General Banning
 To ban a mod you can add it to the config like
 ```json
 "bannedModIds": [
@@ -20,8 +21,7 @@ unbanned by: ```/idban unban id <ModID>```
 
 Now when a player joins if the mod can detect this name in the mod then they will be prevented from joining the server.
 
-***
-
+## 2) Translation Probing
 Now many mods are not detectable by mod channels but here we can use translations in the mods to detect them, lets take the mod [Freecam Mod](https://github.com/hashalite/Freecam) for example. 
 
 ### 1) First we need to extract the mods lang files which we can do that by the following process
@@ -41,11 +41,7 @@ Now many mods are not detectable by mod channels but here we can use translation
 - this can also be done in-game using command: `/idban probe add freecam key.category.freecam.freecam`
 > NOTE: This only allows the Id Ban to detect the mod, to enforce bannin you need to add it to the bannedModIds list
 
-
 ***
-
-***
-
 
 # Additional Information 
 ## 1) Whitelist Mod
