@@ -41,11 +41,13 @@ Now many mods are not detectable by mod channels but here we can use translation
 - this can also be done in-game using command: `/idban probe add freecam key.category.freecam.freecam`
 > NOTE: This only allows the Id Ban to detect the mod, to enforce bannin you need to add it to the bannedModIds list
 
-***
 
 ***
 
-# Additional Information
+***
+
+
+# Additional Information 
 ## 1) Whitelist Mod
 
 The mod also supports whitelisting mods. So for examle there are multiple freecam mods to be detected and you want the mod 'legecy-freecam' to be allowd so then you can provide 'legecy-freecam' in  the modWhitelist so if the player is detected with that mod they will be allowd on the server. This feature is intended to be used with the Keyword Banning Feature
@@ -54,7 +56,7 @@ The mod also supports whitelisting mods. So for examle there are multiple freeca
 
 Suppose there are multiple freecam mods, its not efficient to add every freecam mod in the banned mod list so insted we can just provide 'freecam'  in the bannedKeywords list to ban that mod.
 
-### 3) Player Whitelist
+## 3) Player Whitelist
 If you want to allow some players to bypass mod checking then you can add them to the player whitelist like
 ```json
 "playerWhitelist": [
@@ -62,3 +64,4 @@ If you want to allow some players to bypass mod checking then you can add them t
   ]
 ```
 Or by using in-game command: `/idban whitelist player add <Player Name>`
+***
